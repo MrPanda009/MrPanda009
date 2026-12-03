@@ -25,7 +25,10 @@
       }
     </style>
   </defs>
-  <rect x="2" y="2" width="166" height="38" rx="3" class="bg st-muted" stroke-width="2" stroke-dasharray="5 4" />
-  <g transform="translate(14, 12)"><g transform="translate(9, 9)" fill="none" class="st-muted"><circle cx="0" cy="0" r="8.6" stroke-width="1.8" /><ellipse cx="0" cy="0" rx="4" ry="8.6" stroke-width="1.5" /><line x1="-8" y1="-2.9" x2="8" y2="-2.9" stroke-width="1.4" /><line x1="-8" y1="2.9" x2="8" y2="2.9" stroke-width="1.4" /></g></g>
-  <text x="44" y="26" class="label muted">Portfolio (soon)</text>
+  <rect x="6" y="6" width="166" height="38" rx="3" class="ink" />
+  <rect x="2" y="2" width="166" height="38" rx="3" class="bg st-ink" stroke-width="2.5" />
+  <g transform="translate(14, 12)"><g transform="translate(9, 9)" fill="none" class="st-ink"><circle cx="0" cy="0" r="8.6" stroke-width="1.8" /><ellipse cx="0" cy="0" rx="4" ry="8.6" stroke-width="1.5" /><line x1="-8" y1="-2.9" x2="8" y2="-2.9" stroke-width="1.4" /><line x1="-8" y1="2.9" x2="8" y2="2.9" stroke-width="1.4" /></g></g>
+  <text x="44" y="26" class="label ink">Portfolio</text>
+  <polyline points="149,15 155,21 149,27" fill="none" class="st-ink" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="44" y="30" width="16" height="2" class="coral" shape-rendering="crispEdges" />
 </svg>

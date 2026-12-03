@@ -4,7 +4,7 @@ GitHub **profile README** for Shrey Singh (`MrPanda009`). It is published by pus
 
 The whole page is a stack of hand-written, animated SVGs in a 1-bit, 90s pixel-art style, in a light and a dark theme. `Refernce.png` (light) and `Reference-dark.png` (dark) are the full-page design mockups — treat them as the source of truth for look and content. (The light filename's typo is intentional; don't rename it.)
 
-**Section order deliberately differs from the mockups:** the owner moved FEATURED_PROJECTS to the end. README order is hero → ABOUT_ME/CURRENTLY → TECH_STACK/GITHUB_STATS → LET'S_CONNECT buttons → FEATURED_PROJECTS → footer. LET'S_CONNECT is a row of linked buttons, not the mockups' window (see Links). FEATURED_PROJECTS cards have no illustrations (the owner dropped the mockups' card images) and no carousel arrows or pagination dots, since nothing in a README can scroll. The page ends with the mockups' footer strip ("EXPLORING IDEAS…" + mountains + sun), `assets/footer.svg`, after FEATURED_PROJECTS.
+**Section order deliberately differs from the mockups:** the owner moved FEATURED_PROJECTS to the end. README order is hero → ABOUT_ME/CURRENTLY → TECH_STACK/GITHUB_STATS → LET'S_CONNECT buttons → FEATURED_PROJECTS → footer. LET'S_CONNECT is a row of linked buttons, not the mockups' window (see Links). FEATURED_PROJECTS cards have no illustrations (the owner dropped the mockups' card images) and no carousel arrows or pagination dots, since nothing in a README can scroll. The page ends with the mockups' footer landscape strip (mountains + sun; the closing "EXPLORING IDEAS…" line was dropped on request), `assets/footer.svg`, after FEATURED_PROJECTS.
 
 ## Layout
 
@@ -15,7 +15,7 @@ assets/Hero-Banner.svg            name, badge, tagline, clouds + panda landscape
 assets/bento-about-currently.svg  ABOUT_ME + CURRENTLY_ windows
 assets/bento-bottom.svg           TECH_STACK + GITHUB_STATS windows
 assets/btn-*.svg                  LET'S_CONNECT buttons (github, linkedin, x, email, portfolio)
-assets/footer.svg                 closing line + mountain/sun landscape (hand-written; transparent background)
+assets/footer.svg                 mountain/sun landscape (hand-written; transparent background)
 assets/dark/*.svg                 GENERATED dark variants — never edit by hand
 assets/composed/[dark/]profile.svg GENERATED: hero + both bentos stacked into one SVG per theme — never edit
 assets/composed/[dark/]sheet-*.svg GENERATED: every lower-half part wrapped in a background slice — never edit
@@ -60,11 +60,11 @@ The GITHUB_STATS window in `bento-bottom.svg` is part hand-written, part generat
 
 ## Links
 
-Nothing inside a README image can be clicked (GitHub strips image maps and inline `<svg>`), so LET'S_CONNECT is one small SVG per link (`assets/btn-*.svg`, 176×48, no canvas of their own), each wrapped by `sheet.py` in a background slice and its own `<a>`. The buttons, their order and their links are the `BUTTONS` list at the top of `scripts/sheet.py`. Linked buttons have an ink drop shadow, a chevron and a coral underline; the unlinked Portfolio button is dashed and muted. When the portfolio goes live, give `btn-portfolio.svg` the linked style and add its URL in `BUTTONS`. A new button copies an existing `btn-*.svg`, gets a `BUTTONS` entry, and goes through the theme build like every other asset.
+Nothing inside a README image can be clicked (GitHub strips image maps and inline `<svg>`), so LET'S_CONNECT is one small SVG per link (`assets/btn-*.svg`, 176×48, no canvas of their own), each wrapped by `sheet.py` in a background slice and its own `<a>`. The buttons, their order and their links are the `BUTTONS` list at the top of `scripts/sheet.py`. Linked buttons have an ink drop shadow, a chevron and a coral underline; an unlinked button uses a dashed, muted style. A new button copies an existing `btn-*.svg`, gets a `BUTTONS` entry, and goes through the theme build like every other asset.
 
 When previewing with `gh api markdown`, use `mode=gfm`: `mode=markdown` pulls the `<img>` out of `<a><picture>`, which real READMEs don't do (checked against vercel/next.js's rendered README).
 
-Owner's links: GitHub `github.com/MrPanda009`, LinkedIn `linkedin.com/in/shrey-singh-70898237b/`, X `x.com/MrPanda009w`, email `shrey33005@gmail.com`. Portfolio is "(soon)" — no link yet.
+Owner's links: GitHub `github.com/MrPanda009`, LinkedIn `linkedin.com/in/shrey-singh-70898237b/`, X `x.com/MrPanda009w`, email `shrey33005@gmail.com`, Portfolio `mrpanda.fyi`.
 
 ## Light and dark themes
 
